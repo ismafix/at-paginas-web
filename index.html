@@ -256,6 +256,31 @@ body{padding-bottom:76px}}
 .sched div{display:flex;justify-content:space-between;padding:4px 0;color:#ddd}.sched b{color:#fff}
 .ideal{color:#ffb3ad;font-size:13px;font-weight:700}
 
+.sync3{display:grid;grid-template-columns:215px minmax(0,1fr) 195px;gap:12px;align-items:start}.sync3>*{min-width:0}
+@media(max-width:980px){.sync3{grid-template-columns:1fr}}
+.synccol>small{display:block;font-weight:900;letter-spacing:.08em;font-size:11px;color:#888;margin-bottom:8px}
+.minisite{background:#fff;border:1px solid #e3e3e3;border-radius:12px;overflow:hidden;box-shadow:0 14px 30px #0001}
+.minisite .msnav{background:#0a0a0a;color:#fff;padding:10px 14px;display:flex;gap:12px;font-size:12px;align-items:center}
+.minisite .msnav b{font-size:14px}.minisite .mshero{position:relative;height:110px}
+.minisite .mshero img{width:100%;height:100%;object-fit:cover}
+.minisite .mshero span{position:absolute;left:12px;bottom:10px;background:#000c;color:#fff;padding:6px 10px;border-radius:8px;font-weight:800;font-size:13px}
+.msgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:12px}
+.msprod{border:1px solid #eee;border-radius:10px;overflow:hidden}
+.msprod img{width:100%;height:82px;object-fit:cover;display:block}
+.msprod div{padding:8px}.msprod b{font-size:13px;color:#111;display:block}
+.msprod .pr{color:var(--red);font-weight:900}
+.closedbar{background:var(--red);color:#fff;text-align:center;font-weight:800;font-size:13px;padding:8px}
+.miniapp{background:#111;border-radius:30px;padding:10px;box-shadow:0 20px 40px #0004}
+.miniapp .scr{background:#fff;border-radius:22px;overflow:hidden;min-height:430px;display:flex;flex-direction:column}
+.miniapp .ahead{background:#0a0a0a;color:#fff;padding:14px}
+.miniapp .ahead b{display:block}.miniapp .ahead span{font-size:11px;color:#ffb3ad}
+.miniapp .abody{padding:12px;flex:1}
+.aprod{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid #f0f0f0}
+.aprod img{width:46px;height:46px;object-fit:cover;border-radius:10px}
+.aprod b{font-size:13px;color:#111;display:block}
+.flash{animation:flashbg 1s}
+@keyframes flashbg{0%{background:#ffe9e7}100%{background:transparent}}
+
 @media(max-width:900px){.hero,.stage{grid-template-columns:1fr}.selector{grid-template-columns:repeat(2,1fr)}.section-head{display:block}.section-head p{margin-top:10px}.hero-card{transform:none}}
 @media(max-width:560px){.wrap{padding:0 14px}.selector{grid-template-columns:1fr 1fr}.pkg{padding:13px}.pkg b{font-size:13px}.grid,.kpis,.steps{grid-template-columns:1fr}.preview{padding:20px}.preview h3{font-size:28px}.navcta{padding:9px 12px}.hero{margin-top:36px}h1{font-size:40px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
@@ -307,7 +332,7 @@ const P=[
 {id:'tienda',name:'Tienda en Línea',price:'$12,000',apart:'$3,000',pay:'Resto en 2 pagos',url:'llantera-la-curva.onrender.com',tag:'Ejemplo real funcionando',title:'Carrito y pago en línea',desc:'Como la Llantera La Curva: catálogo real, carrito de compras y pago en línea para vender aunque no estés atendiendo.',includes:['Catálogo con existencias','Carrito de compras','Pago en línea'],tiles:[['Producto','Precio y existencia real.'],['Carrito','Suma y revisa su pedido.'],['Pago','Paga en línea y listo.']],cta:'Agregar al carrito',link:'https://llantera-la-curva.onrender.com',linkText:'Abrir la Llantera real',interactive:'cart'},
 {id:'pro',name:'Tienda Pro',price:'$15,000',apart:'$4,000',pay:'Resto en 2 pagos',url:'tutienda.ejemplo/pedidos',tag:'Ejemplo de demostración',title:'Tu tienda con panel de pedidos',desc:'Cupones, envíos y control de pedidos en un solo lugar para vender más sin perder el orden.',includes:['Cupones de descuento','Envíos configurables','Panel de pedidos'],tiles:[['Pedidos de hoy','12 pedidos por preparar'],['Cupón activo','REYES10 · 10% de descuento'],['Envíos','Local y a domicilio']],cta:'Ver pedidos'},
 {id:'app',name:'App Sencilla',price:'$18,000',apart:'$5,000',pay:'Resto en 2 pagos',url:'app.tunegocio.ejemplo',tag:'Ejemplo de demostración',title:'Una app de ventas en el celular',desc:'Tus clientes piden desde su teléfono, ven sus pedidos y vuelven más fácil a comprar.',includes:['Pedidos desde el celular','Catálogo en la app','Historial del cliente'],phone:true,cta:'Hacer un pedido'},
-{id:'apppagina',name:'App + Página Web',price:'$25,000',apart:'$6,000',pay:'Resto en 2 pagos',url:'tunegocio.ejemplo + app',tag:'Ejemplo de demostración',title:'El mismo negocio, en página y en app',desc:'Lo que cambias en un lado se refleja en el otro: productos, precios y pedidos sincronizados.',includes:['Página y app sincronizadas','Un solo catálogo','Pedidos en un solo lugar'],tiles:[['Página web','Para quien te busca en internet.'],['App','Para tus clientes frecuentes.'],['Sincronizado','Precios y productos al día.']],cta:'Ver cómo se sincroniza'},
+{id:'apppagina',name:'App + Página Web',price:'$25,000',apart:'$6,000',pay:'Resto en 2 pagos',url:'tunegocio.ejemplo + app',tag:'Ejemplo de demostración',title:'El mismo negocio, en página y en app',desc:'Lo que cambias en un lado se refleja en el otro: productos, precios y pedidos sincronizados.',includes:['Página web completa para quien te busca','App para tus clientes frecuentes','Un solo panel: editas una vez y se actualiza en los dos','Pedidos de página y app en un solo lugar','Mismo inventario, sin descuadres'],tiles:[['Página web','Para quien te busca en internet.'],['App','Para tus clientes frecuentes.'],['Sincronizado','Precios y productos al día.']],cta:'Ver cómo se sincroniza'},
 {id:'sistema',name:'Sistema a Medida',price:'desde $30,000',apart:'$7,500',pay:'Resto en 3 pagos',url:'sistema.tunegocio.ejemplo',tag:'Ejemplo de demostración',title:'Tu negocio completo en un panel',desc:'Ventas, inventario, clientes y reportes hechos a la medida de cómo trabajas tú.',includes:['Ventas e inventario','Clientes y reportes','Hecho a tu medida'],dashboard:true,cta:'Ver el panel'}
 ];
 const money=n=>'$'+n.toLocaleString('es-MX');
@@ -394,21 +419,29 @@ function demoHTML(p){
   <div class="bottomnav">${['Inicio','Carrito','Pedidos','Perfil'].map(s=>`<button data-screen="${s}" class="${s===S.app.screen?'on':''}">${s}${s==='Carrito'?' (<span id="appcount">0</span>)':''}</button>`).join('')}</div>
  </div></div>`;
  if(p.id==='apppagina')return `<div class="app-shell">
-  <div class="topnav"><b>Panel de tu negocio</b><span>Productos</span><span>Pedidos</span><span class="sp"></span><span class="badge2 red">Página + App conectadas</span></div>
-  <div class="pane"><div class="cols">
-   <div><h4>Edita una vez, se actualiza en todo</h4><p class="sub">Cambia el nombre, precio o existencia y mira la página y la app al mismo tiempo.</p>
-    <div class="field"><label>Nombre del producto</label><input id="syncname" value="${S.sync.name}"></div>
-    <div class="field"><label>Precio (MXN)</label><input id="syncpricein" type="number" value="${S.sync.price}" min="1"></div>
-    <div class="field"><label>Existencias</label><input id="syncstockin" type="number" value="${S.sync.stock}" min="0"></div>
-    <button class="btn small" id="promotoggle"></button>
-    <button class="btn small ghost" id="syncorder">Simular pedido nuevo</button>
-    <div id="syncorders" style="margin-top:12px"></div>
+  <div class="topnav"><b>Panel de tu negocio</b><span>Productos</span><span>Pedidos</span><span>Reportes</span><span class="sp"></span><span class="badge2 red">Un solo panel controla los dos</span></div>
+  <div class="pane">
+   <div class="kpis" style="margin-top:0" id="synckpis"></div>
+   <div class="sync3">
+    <div class="synccol"><small>1 · TU PANEL (EDITAS AQUÍ)</small>
+     <div class="sidebox">
+      <div class="field"><label>Producto a editar</label><select id="syncsel"></select></div>
+      <div class="field"><label>Nombre</label><input id="syncname"></div>
+      <div class="field"><label>Precio (MXN)</label><input id="syncpricein" type="number" min="1"></div>
+      <div class="field"><label>Existencias</label><input id="syncstockin" type="number" min="0"></div>
+      <button class="btn small" id="promotoggle" style="width:100%"></button>
+      <button class="btn small ghost" id="opentoggle" style="width:100%;margin-top:8px"></button>
+      <hr style="border:0;border-top:1px solid #e5e5e5;margin:14px 0">
+      <b style="color:#111">Pedidos que llegan</b>
+      <div style="display:flex;gap:6px;margin:10px 0"><button class="btn small" id="orderpage">Pedido desde la página</button><button class="btn small ghost" id="orderapp">Desde la app</button></div>
+      <div id="syncorders"></div>
+     </div>
+    </div>
+    <div class="synccol"><small>2 · TU PÁGINA WEB (PARA QUIEN TE BUSCA)</small><div class="minisite" id="syncsite"></div></div>
+    <div class="synccol"><small>3 · TU APP (PARA CLIENTES FRECUENTES)</small><div class="miniapp"><div class="scr" id="syncapp"></div></div></div>
    </div>
-   <div>
-    <div class="syncview"><small>PÁGINA WEB</small>${thumb(IM.vr,'Producto')}<b class="syncname"></b><div class="syncprice" style="color:var(--red);font-weight:900;font-size:20px"></div><span class="syncstock" style="font-size:12px;color:#777"></span><br><span class="badge2 red syncpromo"></span></div>
-    <div class="syncview" style="margin-top:12px"><small>APP DEL CLIENTE</small><div class="row"><span class="foodrow"><img src="${IM.vr}" alt="Producto"><span><b class="syncname" style="color:#111"></b><br><span class="syncprice"></span> · <span class="syncstock"></span></span></span><span class="badge2 red syncpromo"></span></div></div>
-   </div>
-  </div></div></div>`;
+   <p style="font-size:13px;color:#666;margin-top:14px">Esto es lo que vale el paquete: no capturas dos veces, no se te descuadra un precio y los pedidos de la página y de la app caen en el mismo panel.</p>
+  </div></div>`;
  if(p.id==='sistema')return `<div class="app-shell"><div class="admin">
   <div class="side"><b>Sistema del negocio<br><small style="color:#888">Sucursal Centro</small></b>
   ${['Resumen','Punto de venta','Inventario','Clientes'].map(t=>`<button data-systab="${t}" class="${t===S.sys.tab?'on':''}">${t}</button>`).join('')}</div>
@@ -589,21 +622,53 @@ function bindDemo(p){
   draw();
  }
  if(p.id==='apppagina'){
-  const draw=()=>{
-   qa('.syncname').forEach(e=>e.textContent=S.sync.name);
-   qa('.syncprice').forEach(e=>e.textContent=money(S.sync.price));
-   qa('.syncstock').forEach(e=>e.textContent=S.sync.stock>0?S.sync.stock+' disponibles':'Agotado');
-   qa('.syncpromo').forEach(e=>e.textContent=S.sync.promo?'Promo 2x1 activa':'Sin promo');
-   q('#promotoggle').textContent=S.sync.promo?'Quitar promo 2x1':'Activar promo 2x1';
-   q('#syncorders').innerHTML=S.sync.orders.length?`<b style="color:#111">Pedidos recientes</b>${S.sync.orders.map(o=>`<div class="line" style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px dashed #ddd;font-size:13px;color:#444"><span>${o[0]}</span><b>${o[1]}</b></div>`).join('')}`:'';
+  if(!S.sync.products){S.sync={products:[
+    {n:'Vestido rojo',p:499,stock:9,img:IM.vr,promo:false},
+    {n:'Tenis urbano',p:899,stock:8,img:IM.te,promo:false},
+    {n:'Bolsa verde',p:649,stock:4,img:IM.bo,promo:true},
+    {n:'Gorra roja',p:249,stock:22,img:IM.go,promo:false}],
+   sel:0,open:true,orders:[],ventas:3240,visitas:486}}
+  const cur=()=>S.sync.products[S.sync.sel];
+  const draw=(flash)=>{
+   q('#synckpis').innerHTML=`<div class="kpi"><small>Ventas de hoy (página + app)</small><b>${money(S.sync.ventas)}</b></div><div class="kpi"><small>Pedidos hoy</small><b>${S.sync.orders.length+11}</b></div><div class="kpi"><small>Visitas a tu página</small><b>${S.sync.visitas}</b></div>`;
+   const sel=q('#syncsel');
+   sel.innerHTML=S.sync.products.map((x,i)=>`<option value="${i}" ${i===S.sync.sel?'selected':''}>${x.n}</option>`).join('');
+   if(document.activeElement!==q('#syncname'))q('#syncname').value=cur().n;
+   if(document.activeElement!==q('#syncpricein'))q('#syncpricein').value=cur().p;
+   if(document.activeElement!==q('#syncstockin'))q('#syncstockin').value=cur().stock;
+   q('#promotoggle').textContent=cur().promo?'Quitar promo 2x1 de este producto':'Activar promo 2x1 en este producto';
+   q('#opentoggle').textContent=S.sync.open?'Cerrar tienda (página y app)':'Abrir tienda';
+   q('#syncsite').innerHTML=`
+    <div class="msnav"><b>Moda Central</b><span>Inicio</span><span>Productos</span><span>Ofertas</span><span style="margin-left:auto" class="cartpill">Carrito</span></div>
+    ${S.sync.open?'':'<div class="closedbar">Tienda cerrada por hoy · Abrimos mañana 9:00</div>'}
+    <div class="mshero"><img src="${IM.br}" alt="Portada de la tienda"><span>Nueva temporada · Envío gratis desde $999</span></div>
+    <div class="msgrid">${S.sync.products.map((x,i)=>`<div class="msprod ${flash&&i===S.sync.sel?'flash':''}"><img src="${x.img}" alt="${x.n}"><div><b>${x.n}</b><span class="pr">${money(x.p)}</span> ${x.promo?'<span class="badge2 red">2x1</span>':''}<br><small style="color:#888">${x.stock>0?x.stock+' disponibles':'Agotado'}</small></div></div>`).join('')}</div>`;
+   q('#syncapp').innerHTML=`
+    <div class="ahead"><b>Moda Central</b><span>${S.sync.open?'Abierto · Pide y recoge en 30 min':'Cerrado · Abrimos mañana 9:00'}</span></div>
+    <div class="abody">
+     <div class="heroimg" style="height:86px;margin-bottom:8px"><img src="${IM.vr}" alt="Promo en la app"><div class="cap"><b style="font-size:14px">Puntos dobles hoy</b></div></div>
+     ${S.sync.products.map((x,i)=>`<div class="aprod ${flash&&i===S.sync.sel?'flash':''}"><img src="${x.img}" alt="${x.n}"><span style="flex:1"><b>${x.n}</b><span style="color:var(--red);font-weight:800;font-size:13px">${money(x.p)}</span> <small style="color:#888">${x.stock>0?x.stock+' disp.':'Agotado'}</small> ${x.promo?'<span class="badge2 red">2x1</span>':''}</span><button class="btn small" style="padding:6px 11px" ${x.stock>0&&S.sync.open?'':'disabled'}>+</button></div>`).join('')}
+     <p style="font-size:12px;color:#888;margin-top:10px">Tus clientes frecuentes piden en 3 toques y juntan puntos.</p>
+    </div>
+    <div class="bottomnav"><button class="on">Inicio</button><button>Carrito</button><button>Pedidos</button><button>Perfil</button></div>`;
+   q('#syncorders').innerHTML=S.sync.orders.length?S.sync.orders.map((o,i)=>`<div class="line"><span>${o[0]}<br><small style="color:#999">${o[2]}</small></span><span><b>${o[1]}</b><br><button class="chip" data-ostatus="${i}">${o[3]}${o[3]==='Entregado'?'':' →'}</button></span></div>`).join('')
+    :'<p style="font-size:13px;color:#777">Simula un pedido y mira cómo cae aquí, venga de la página o de la app.</p>';
+   qa('[data-ostatus]').forEach(b=>b.onclick=()=>{const flow=['Nuevo','Preparando','Entregado'];const o=S.sync.orders[b.dataset.ostatus];o[3]=flow[Math.min(flow.indexOf(o[3])+1,2)];draw()});
   };
-  q('#syncname').oninput=e=>{S.sync.name=e.target.value||'Producto';draw()};
-  q('#syncpricein').oninput=e=>{if(+e.target.value>0)S.sync.price=+e.target.value;draw()};
-  q('#syncstockin').oninput=e=>{S.sync.stock=Math.max(0,+e.target.value||0);draw()};
-  q('#promotoggle').onclick=()=>{S.sync.promo=!S.sync.promo;draw()};
-  q('#syncorder').onclick=()=>{if(S.sync.stock>0)S.sync.stock--;q('#syncstockin').value=S.sync.stock;S.sync.orders.unshift([S.sync.name+' · pedido nuevo',money(S.sync.price)]);draw();pulse(q('#syncorders'))};
+  const order=src=>{const x=cur();if(!S.sync.open||x.stock<=0){S.sync.orders.unshift([x.n+' · sin existencia o tienda cerrada',money(0),src,'Nuevo']);draw();return}
+   x.stock--;S.sync.ventas+=x.p;S.sync.visitas+=src==='Página web'?3:1;
+   S.sync.orders.unshift([x.n,money(x.p),src,'Nuevo']);draw(true);pulse(q('#syncorders'))};
+  q('#syncsel').onchange=e=>{S.sync.sel=+e.target.value;draw(true)};
+  q('#syncname').oninput=e=>{cur().n=e.target.value||'Producto';draw(true)};
+  q('#syncpricein').oninput=e=>{if(+e.target.value>0){cur().p=+e.target.value;draw(true)}};
+  q('#syncstockin').oninput=e=>{cur().stock=Math.max(0,+e.target.value||0);draw(true)};
+  q('#promotoggle').onclick=()=>{cur().promo=!cur().promo;draw(true)};
+  q('#opentoggle').onclick=()=>{S.sync.open=!S.sync.open;draw()};
+  q('#orderpage').onclick=()=>order('Página web');
+  q('#orderapp').onclick=()=>order('App');
   draw();
  }
+
  if(p.id==='sistema'){
   const draw=()=>{
    qa('[data-systab]').forEach(b=>b.classList.toggle('on',b.dataset.systab===S.sys.tab));
