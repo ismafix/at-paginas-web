@@ -1,5 +1,9 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Páginas web y apps para negocios locales en Ecatepec. Toca cada paquete y míralo funcionar: precios desde $4,000 MXN, pago en partes.">
+<meta property="og:title" content="AT Páginas Web — Toca un paquete y míralo funcionar">
+<meta property="og:description" content="Ejemplos funcionando de cada paquete, precios claros y pago en partes. Ecatepec, Estado de México.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23e10600'/%3E%3Ctext x='32' y='44' font-size='36' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
 <title>AT Páginas Web — Toca un paquete y míralo funcionar</title>
 <style>
 :root{--black:#0a0a0b;--coal:#141416;--panel:#1b1b1e;--red:#e10600;--red2:#ff2b1f;--gray:#8a8f98;--line:#26262a;--bg:#f4f4f5;--ink:#111113;--mut:#5c6068;--card:#fff}
@@ -232,6 +236,26 @@ table.tb{width:100%;border-collapse:collapse;font-size:13px;color:#333}
 .okbox{background:#0a0a0a;color:#fff;border-radius:12px;padding:16px;margin-top:12px;animation:pop .4s both}
 .okbox b{color:#ff6b61}
 
+
+.compare{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 14px 34px #0001;font-size:14px}
+.compare th{background:#0a0a0a;color:#fff;text-align:left;padding:13px 14px}
+.compare td{padding:12px 14px;border-bottom:1px solid #eee;color:#333}
+.compare tr:hover td{background:#fff5f4}
+.compare .pr{color:var(--red);font-weight:900;white-space:nowrap}
+.faqg{background:#fff;border-radius:14px;padding:6px 20px;box-shadow:0 14px 34px #0001}
+.faqg .faq button{font-size:16px;padding:16px 2px}
+.finalcta{background:#0a0a0a;color:#fff;border-radius:18px;padding:38px 28px;text-align:center;margin:44px 0 10px;position:relative;overflow:hidden}
+.finalcta h2{margin:0 0 10px;font-size:clamp(26px,4vw,40px);text-transform:uppercase}
+.finalcta p{color:#ccc;max-width:560px;margin:0 auto 20px}
+.stickybar{display:none}
+@media(max-width:760px){.stickybar{display:flex;position:fixed;left:10px;right:10px;bottom:10px;z-index:60;background:#0a0a0a;color:#fff;border-radius:14px;padding:10px 12px;align-items:center;gap:10px;box-shadow:0 16px 36px #0007}
+.stickybar b{display:block;font-size:13px}.stickybar span{font-size:12px;color:#ffb3ad}
+.stickybar a{margin-left:auto;background:var(--red);color:#fff;text-decoration:none;font-weight:900;padding:11px 16px;border-radius:10px;white-space:nowrap}
+body{padding-bottom:76px}}
+.sched{background:#ffffff14;border:1px solid #ffffff2a;border-radius:12px;padding:12px 14px;margin:14px 0;font-size:13px}
+.sched div{display:flex;justify-content:space-between;padding:4px 0;color:#ddd}.sched b{color:#fff}
+.ideal{color:#ffb3ad;font-size:13px;font-weight:700}
+
 @media(max-width:900px){.hero,.stage{grid-template-columns:1fr}.selector{grid-template-columns:repeat(2,1fr)}.section-head{display:block}.section-head p{margin-top:10px}.hero-card{transform:none}}
 @media(max-width:560px){.wrap{padding:0 14px}.selector{grid-template-columns:1fr 1fr}.pkg{padding:13px}.pkg b{font-size:13px}.grid,.kpis,.steps{grid-template-columns:1fr}.preview{padding:20px}.preview h3{font-size:28px}.navcta{padding:9px 12px}.hero{margin-top:36px}h1{font-size:40px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
@@ -251,7 +275,29 @@ table.tb{width:100%;border-collapse:collapse;font-size:13px;color:#333}
 <section class="steps"><div class="step"><div class="num">1</div><b>Eliges el paquete</b><p>Lo ves funcionando antes de decidir y sabes desde el inicio cuánto apartas.</p></div>
 <div class="step"><div class="num">2</div><b>Lo hacemos con tu negocio</b><p>Con tus servicios, tus productos, tus fotos y tus precios reales.</p></div>
 <div class="step"><div class="num">3</div><b>Pagas en partes</b><p>Sin soltar todo de golpe: apartas para empezar y el resto conforme avanza la entrega.</p></div></section>
+
+<section style="margin-top:52px"><div class="section-head"><h2>Compara <i>paquetes</i></h2><p>Precio claro desde el inicio. Todos con pago en partes; dominio y hosting se cotizan aparte.</p></div>
+<div style="overflow:auto"><table class="compare"><tr><th>Paquete</th><th>Ideal para</th><th>Precio</th><th>Apartas con</th></tr>
+<tr><td><b>Página Básica</b></td><td>Que te encuentren: servicios, horario y ubicación</td><td class="pr">$4,000</td><td>$1,000</td></tr>
+<tr><td><b>Página Negocio</b></td><td>Citas en línea sin estar pegado al celular</td><td class="pr">$7,500</td><td>$2,000</td></tr>
+<tr><td><b>Página + Catálogo</b></td><td>Mostrar productos con precio y recibir pedidos por mensaje</td><td class="pr">$9,500</td><td>$2,500</td></tr>
+<tr><td><b>Tienda en Línea</b></td><td>Vender con carrito y pago en línea, como la Llantera La Curva</td><td class="pr">$12,000</td><td>$3,000</td></tr>
+<tr><td><b>Tienda Pro</b></td><td>Panel de pedidos, inventario y cupones</td><td class="pr">$15,000</td><td>$4,000</td></tr>
+<tr><td><b>App Sencilla</b></td><td>Pedidos desde el celular de tu cliente</td><td class="pr">$18,000</td><td>$5,000</td></tr>
+<tr><td><b>App + Página Web</b></td><td>El mismo negocio en página y app, sincronizados</td><td class="pr">$25,000</td><td>$6,000</td></tr>
+<tr><td><b>Sistema a Medida</b></td><td>Ventas, inventario y clientes a tu forma de trabajar</td><td class="pr">desde $30,000</td><td>$7,500</td></tr>
+</table></div></section>
+<section style="margin-top:52px"><div class="section-head"><h2>Preguntas <i>frecuentes</i></h2><p>Lo que todo negocio pregunta antes de apartar.</p></div>
+<div class="faqg">
+<div class="faq"><button>¿Cómo es el pago en partes?</button><div>Apartas con el monto de cada paquete para empezar y el resto se paga en partes conforme avanza el trabajo. No sueltas todo de golpe y ves tu página funcionando antes de liquidar.</div></div>
+<div class="faq"><button>¿El dominio y el hosting están incluidos?</button><div>No, se cotizan aparte porque quedan a tu nombre: tu página es tuya, no queda amarrada a nosotros.</div></div>
+<div class="faq"><button>¿Qué necesito darles para empezar?</button><div>El nombre de tu negocio, tus servicios o productos con precios y fotos si tienes. Si no tienes fotos, te decimos cuáles tomar con tu celular.</div></div>
+<div class="faq"><button>¿Puedo ver un ejemplo real funcionando?</button><div>Sí: la Llantera La Curva es una tienda real en línea con carrito y pago. Ábrela desde el paquete Tienda en Línea de arriba y pruébala.</div></div>
+<div class="faq"><button>¿Y si mi negocio no encaja en un paquete?</button><div>Para eso está el Sistema a Medida: se arma según cómo trabajas tú, no al revés. Escríbenos y lo cotizamos sin compromiso.</div></div>
+</div></section>
+<section class="finalcta"><h2>Tu negocio, vendiendo también en línea</h2><p>Elige un paquete, aparta con una parte y mira tu página tomar forma. Escríbenos por mensaje directo y lo cotizamos con tu negocio.</p><a class="btn" href="https://www.instagram.com/at.paginasweb/" target="_blank" rel="noopener">Cotizar por mensaje directo</a></section>
 </div></main>
+<div class="stickybar" id="stickybar"><div><b id="stickyname">Tienda en Línea</b><span id="stickyprice">$12,000 · Aparta $3,000</span></div><a href="https://www.instagram.com/at.paginasweb/" target="_blank" rel="noopener">Quiero este</a></div>
 <footer><div class="wrap"><b>AT Páginas Web</b><span>@at.paginasweb · Precios en MXN · Dominio y hosting aparte</span></div></footer>
 <script>
 const P=[
@@ -285,7 +331,7 @@ const FOOD2=[
 const S={
  book:{svc:null,staff:'Sin preferencia',day:null,time:null,done:null,mis:[]},
  cat:{f:'Todo',q:'',sort:'rel',pedido:{},detail:null,size:'M',sent:null},
- shop:{cart:{},view:'tienda',ship:60,order:null},
+ shop:{cart:{},view:'tienda',ship:60,order:null,coupon:false,err:'',name:'',addr:''},
  pro:{tab:'Pedidos',orders:[['#1042','María G.','Tenis urbano','Nuevo',899],['#1041','Jorge L.','Gorra roja x2','Preparando',498],['#1040','Ana P.','Vestido rojo','Enviado',499],['#1039','Luis R.','Mochila gris','Entregado',649]],stock:PRODS.map(p=>p.stock),coupons:[['REYES10','10% de descuento','Activo']],msg:''},
  app:{screen:'Inicio',cart:{},step:0,ordered:false},
  sync:{name:'Vestido rojo',price:499,stock:9,promo:false,orders:[]},
@@ -387,7 +433,7 @@ function bindDemo(p){
    <div class="line"><span>Hora</span><b>${S.book.time||'—'}</b></div>
    <div class="tot"><span>Total</span><span>${S.book.svc!==null?money(svcs[S.book.svc][1]):'$0'}</span></div>
    <p style="font-size:12px;color:#777">Pagas en el local. Te llega recordatorio antes de tu cita.</p>`;
-   q('#miscitas').innerHTML=S.book.mis.length?`<b>Mis citas</b>${S.book.mis.map(m=>`<div class="line"><span>${m[0]}</span><b>${m[1]}</b></div>`).join('')}`:'';
+   q('#miscitas').innerHTML=S.book.mis.length?`<b>Mis citas</b>${S.book.mis.map((m,i)=>`<div class="line"><span>${m[0]}</span><span><b>${m[1]}</b> <button class="chip" data-cancel="${i}">Cancelar</button></span></div>`).join('')}`:'';
   };
   qa('[data-svc]').forEach(el=>el.onclick=()=>{S.book.svc=+el.dataset.svc;qa('[data-svc]').forEach(x=>x.style.borderColor=x===el?'var(--red)':'');draw()});
   qa('[data-staff]').forEach(b=>b.onclick=()=>{S.book.staff=b.dataset.staff;qa('[data-staff]').forEach(x=>x.classList.toggle('on',x===b));draw()});
@@ -402,6 +448,7 @@ function bindDemo(p){
    draw();
   };
   draw();
+  prev.addEventListener('click',e=>{const b=e.target.closest('[data-cancel]');if(b){S.book.mis.splice(+b.dataset.cancel,1);draw()}});
  }
  if(p.id==='catalogo'){
   const draw=()=>{
@@ -409,10 +456,10 @@ function bindDemo(p){
    if(S.cat.sort==='asc')items.sort((a,b)=>a.p-b.p); if(S.cat.sort==='desc')items.sort((a,b)=>b.p-a.p);
    q('#catgrid').innerHTML=items.length?items.map(x=>`<div class="prod">${thumb(x.img,x.n)}<b>${x.n}</b><span>${x.c} · ${money(x.p)}</span><span class="badge2 ${x.stock<=5?'red':'gray'}">${x.stock<=5?'Quedan '+x.stock:'Disponible'}</span><button class="btn small" data-detail="${x.i}">Ver y pedir</button></div>`).join(''):'<p style="color:#777">Sin resultados para tu búsqueda.</p>';
    qa('[data-detail]').forEach(b=>b.onclick=()=>{S.cat.detail=+b.dataset.detail;drawDetail()});
-   const entries=Object.entries(S.cat.pedido);const total=entries.reduce((a,[i,n])=>a+PRODS[i].p*n,0);const count=entries.reduce((a,[,n])=>a+n,0);
+   const entries=Object.entries(S.cat.pedido);const total=entries.reduce((a,[k,n])=>a+PRODS[k.split('|')[0]].p*n,0);const count=entries.reduce((a,[,n])=>a+n,0);
    q('#catpill').textContent='Mi pedido · '+count;
    q('#catbar').innerHTML=S.cat.sent?`<span><b>Pedido ${S.cat.sent} listo para enviar.</b> El negocio lo recibe por mensaje con productos, tallas y total.</span>`
-    :count?`<span><b>Tu pedido:</b> ${entries.map(([i,n])=>`${PRODS[i].n} x${n}`).join(', ')}<br><b>Total ${money(total)}</b> · Se confirma por mensaje, sin pago en línea.</span><button class="btn small" id="catsend">Enviar pedido por mensaje</button>`
+    :count?`<span><b>Tu pedido:</b> ${entries.map(([k,n])=>`${PRODS[k.split('|')[0]].n} talla ${k.split('|')[1]} x${n}`).join(', ')}<br><b>Total ${money(total)}</b> · Se confirma por mensaje, sin pago en línea.</span><button class="btn small" id="catsend">Enviar pedido por mensaje</button>`
     :'<span>Tu pedido está vacío. Abre un producto y agrégalo con su talla.</span>';
    const send=q('#catsend'); if(send)send.onclick=()=>{S.cat.sent='#P-'+Math.floor(1000+Math.random()*9000);S.cat.pedido={};draw()};
   };
@@ -427,7 +474,7 @@ function bindDemo(p){
    </div></div></div>`;
    qa('[data-size]').forEach(b=>b.onclick=()=>{S.cat.size=b.dataset.size;drawDetail()});
    q('#catclose').onclick=()=>{S.cat.detail=null;drawDetail()};
-   q('#catadd').onclick=()=>{S.cat.pedido[S.cat.detail]=(S.cat.pedido[S.cat.detail]||0)+1;S.cat.sent=null;draw();pulse(q('#catbar'))};
+   q('#catadd').onclick=()=>{const k=S.cat.detail+'|'+S.cat.size;S.cat.pedido[k]=(S.cat.pedido[k]||0)+1;S.cat.sent=null;draw();pulse(q('#catbar'))};
   };
   qa('[data-filter]').forEach(b=>b.onclick=()=>{S.cat.f=b.dataset.filter;qa('[data-filter]').forEach(x=>x.classList.toggle('on',x===b));draw()});
   q('#catq').oninput=e=>{S.cat.q=e.target.value;draw()};
@@ -445,11 +492,11 @@ function bindDemo(p){
     qa('[data-add]').forEach(b=>b.onclick=()=>{S.shop.cart[b.dataset.add]=(S.shop.cart[b.dataset.add]||0)+1;draw();pulse(q('#shopbar'))});
     const g=q('#gocheck');if(g)g.onclick=()=>{S.shop.view='checkout';draw()};
    }else if(S.shop.view==='checkout'){
-    const ship=sub>=999?0:S.shop.ship;
+    const ship=sub>=999?0:S.shop.ship;const desc=S.shop.coupon?Math.round(sub*.1):0;
     q('#shopview').innerHTML=`<h4>Finalizar compra</h4><div class="cols"><div>
      ${entries.map(([i,n])=>`<div class="row"><span class="foodrow"><img src="${PRODS[i].img}" alt="${PRODS[i].n}"><span><b style="color:#111">${PRODS[i].n}</b><br>${money(PRODS[i].p)}</span></span>${qtyBtns('qty',i,n)}</div>`).join('')}
-     <div class="field" style="margin-top:12px"><label>Nombre</label><input id="ckname" placeholder="Tu nombre"></div>
-     <div class="field"><label>Dirección de entrega</label><input id="ckaddr" placeholder="Calle, número, colonia"></div>
+     <div class="field" style="margin-top:12px"><label>Nombre</label><input id="ckname" placeholder="Tu nombre" value="${S.shop.name}"></div>
+     <div class="field"><label>Dirección de entrega</label><input id="ckaddr" placeholder="Calle, número, colonia" value="${S.shop.addr}"></div>
      <b style="color:#111;font-size:13px">Entrega</b>
      <div class="chips"><button class="chip${S.shop.ship===60?' on':''}" data-ship="60">Envío a domicilio $60</button><button class="chip${S.shop.ship===0?' on':''}" data-ship="0">Recoger en tienda gratis</button></div>
      <b style="color:#111;font-size:13px">Pago</b>
@@ -458,14 +505,21 @@ function bindDemo(p){
     <div class="sidebox"><b>Resumen</b>
      <div class="line"><span>Subtotal</span><b>${money(sub)}</b></div>
      <div class="line"><span>Envío</span><b>${ship===0?'Gratis':money(ship)}</b></div>
-     <div class="tot"><span>Total</span><span>${money(sub+ship)}</span></div>
-     <button class="btn" id="paybtn" style="width:100%;margin-top:12px">Pagar ${money(sub+ship)}</button>
+     ${desc?`<div class="line"><span>Cupón REYES10</span><b>-${money(desc)}</b></div>`:''}
+     <div class="toolbar" style="margin-top:10px"><input id="shopcoupon" placeholder="Cupón: prueba REYES10"><button class="btn small" id="applycoupon">Aplicar</button></div>
+     <div style="font-size:12px;color:#777">${sub>=999?'Ya tienes envío gratis.':'Te faltan '+money(999-sub)+' para envío gratis.'}</div>
+     <div style="height:8px;background:#eee;border-radius:99px;margin:6px 0 4px"><div style="height:100%;width:${Math.min(100,sub/999*100)}%;background:var(--red);border-radius:99px;transition:.5s"></div></div>
+     ${S.shop.err?`<div class="alert" style="margin-top:10px">${S.shop.err}</div>`:''}
+     <div class="tot"><span>Total</span><span>${money(sub-desc+ship)}</span></div>
+     <button class="btn" id="paybtn" style="width:100%;margin-top:12px">Pagar ${money(sub-desc+ship)}</button>
      <button class="btn ghost" id="backshop" style="width:100%;margin-top:8px">Seguir comprando</button>
     </div></div>`;
     qa('[data-qty]').forEach(b=>b.onclick=()=>{const[i,d]=b.dataset.qty.split('|');S.shop.cart[i]+= +d;if(S.shop.cart[i]<=0)delete S.shop.cart[i];draw()});
     qa('[data-ship]').forEach(b=>b.onclick=()=>{S.shop.ship=+b.dataset.ship;draw()});
     q('#backshop').onclick=()=>{S.shop.view='tienda';draw()};
-    q('#paybtn').onclick=()=>{S.shop.order='#'+Math.floor(1000+Math.random()*9000);S.shop.view='done';draw()};
+    q('#ckname').oninput=e=>S.shop.name=e.target.value;q('#ckaddr').oninput=e=>S.shop.addr=e.target.value;
+    const acp=q('#applycoupon');if(acp)acp.onclick=()=>{S.shop.coupon=q('#shopcoupon').value.trim().toUpperCase()==='REYES10';S.shop.err=S.shop.coupon?'':'Ese cupón no existe. Prueba REYES10.';draw()};
+    q('#paybtn').onclick=()=>{if(!q('#ckname').value.trim()||!q('#ckaddr').value.trim()){S.shop.err='Falta tu nombre o la dirección de entrega.';draw();return}S.shop.err='';S.shop.order='#'+Math.floor(1000+Math.random()*9000);S.shop.view='done';draw()};
    }else{
     q('#shopview').innerHTML=`<div class="okbox" style="margin-top:0"><b>Pedido ${S.shop.order} confirmado</b><br>Te llega el comprobante y el seguimiento de tu envío. Así compra tu cliente aunque no estés atendiendo.</div>
     <button class="btn" id="again" style="margin-top:14px">Volver a la tienda</button>`;
@@ -484,7 +538,7 @@ function bindDemo(p){
     <p style="font-size:13px;color:#666">Producto más vendido: <b style="color:#111">Tenis urbano</b> · Ticket promedio: <b style="color:#111">${money(Math.round(ventas/S.pro.orders.length))}</b></p>`;
    if(S.pro.tab==='Pedidos')q('#propane').innerHTML=`<h4>Pedidos</h4><p class="sub">Avanza el estado y tu cliente ve el seguimiento.</p>
     <table class="tb"><tr><th>Folio</th><th>Cliente</th><th>Producto</th><th>Total</th><th>Estado</th></tr>
-    ${S.pro.orders.map((o,i)=>`<tr><td><b>${o[0]}</b></td><td>${o[1]}</td><td>${o[2]}</td><td>${money(o[4])}</td><td><button class="chip" data-order="${i}">${o[3]} →</button></td></tr>`).join('')}</table>`;
+    ${S.pro.orders.map((o,i)=>`<tr><td><b>${o[0]}</b></td><td>${o[1]}</td><td>${o[2]}</td><td>${money(o[4])}</td><td><button class="chip" data-order="${i}" ${o[3]==='Entregado'?'disabled style="opacity:.5"':'' }>${o[3]}${o[3]==='Entregado'?'':' →'}</button></td></tr>`).join('')}</table>`;
    if(S.pro.tab==='Inventario')q('#propane').innerHTML=`<h4>Inventario</h4><p class="sub">Ajusta existencias y recibe aviso cuando algo se está acabando.</p>
     ${S.pro.stock.some(s=>s<=5)?`<div class="alert">Aviso: ${PRODS.filter((x,i)=>S.pro.stock[i]<=5).map(x=>x.n).join(', ')} con pocas existencias.</div>`:''}
     <table class="tb"><tr><th>Producto</th><th>Precio</th><th>Existencias</th><th>Ajustar</th></tr>
@@ -528,7 +582,7 @@ function bindDemo(p){
     <p style="font-size:13px;color:#666;margin-top:12px">Tus clientes juntan puntos y vuelven a pedir sin que les escribas.</p>`;
    qa('[data-food]').forEach(b=>b.onclick=()=>{const[i,d]=b.dataset.food.split('|');S.app.cart[i]=(S.app.cart[i]||0)+ +d;if(S.app.cart[i]<=0)delete S.app.cart[i];draw()});
    const g=q('#goCart');if(g)g.onclick=()=>{S.app.screen='Carrito';draw()};
-   const o=q('#apporder');if(o)o.onclick=()=>{S.app.ordered=true;S.app.step=0;S.app.screen='Pedidos';draw()};
+   const o=q('#apporder');if(o)o.onclick=()=>{S.app.cart={};S.app.ordered=true;S.app.step=0;S.app.screen='Pedidos';draw()};
    const a=q('#advstep');if(a)a.onclick=()=>{S.app.step=Math.min(S.app.step+1,3);draw()};
   };
   qa('[data-screen]').forEach(b=>b.onclick=()=>{S.app.screen=b.dataset.screen;draw()});
@@ -544,7 +598,7 @@ function bindDemo(p){
    q('#syncorders').innerHTML=S.sync.orders.length?`<b style="color:#111">Pedidos recientes</b>${S.sync.orders.map(o=>`<div class="line" style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px dashed #ddd;font-size:13px;color:#444"><span>${o[0]}</span><b>${o[1]}</b></div>`).join('')}`:'';
   };
   q('#syncname').oninput=e=>{S.sync.name=e.target.value||'Producto';draw()};
-  q('#syncpricein').oninput=e=>{S.sync.price=Math.max(1,+e.target.value||1);draw()};
+  q('#syncpricein').oninput=e=>{if(+e.target.value>0)S.sync.price=+e.target.value;draw()};
   q('#syncstockin').oninput=e=>{S.sync.stock=Math.max(0,+e.target.value||0);draw()};
   q('#promotoggle').onclick=()=>{S.sync.promo=!S.sync.promo;draw()};
   q('#syncorder').onclick=()=>{if(S.sync.stock>0)S.sync.stock--;q('#syncstockin').value=S.sync.stock;S.sync.orders.unshift([S.sync.name+' · pedido nuevo',money(S.sync.price)]);draw();pulse(q('#syncorders'))};
@@ -569,7 +623,7 @@ function bindDemo(p){
      <button class="btn" id="charge" style="width:100%;margin-top:10px" ${entries.length?'':'disabled'}>Cobrar</button>
      <div id="charged">${S.sys.charged?`<div class="okbox">Venta registrada<br><b>${S.sys.charged}</b><br>Inventario actualizado.</div>`:''}</div>
     </div></div>`;
-    qa('[data-pos]').forEach(b=>b.onclick=()=>{const i=b.dataset.pos;if(S.sys.stock[i]>0){S.sys.ticket[i]=(S.sys.ticket[i]||0)+1;S.sys.charged=null;draw()}});
+    qa('[data-pos]').forEach(b=>b.onclick=()=>{const i=b.dataset.pos;if((S.sys.ticket[i]||0)<S.sys.stock[i]){S.sys.ticket[i]=(S.sys.ticket[i]||0)+1;S.sys.charged=null;draw()}});
     const c=q('#charge');if(c)c.onclick=()=>{Object.entries(S.sys.ticket).forEach(([i,n])=>S.sys.stock[i]-=n);S.sys.ventas+=total;S.sys.pedidos++;S.sys.charged=money(total)+' · Folio V-'+S.sys.pedidos;S.sys.ticket={};draw()};
    }
    if(S.sys.tab==='Inventario'){
@@ -595,13 +649,20 @@ function render(i){cur=i;const p=P[i];prev.classList.remove('swap');void prev.of
 let body=demoHTML(p);
 prev.innerHTML=`<span class="demo-tag">${p.tag}</span><h3>${p.title}</h3><p>${p.desc}</p>${body}<div class="actions"><span class="status">Pruébalo: todo lo de arriba funciona de verdad.</span>${p.link?`<a class="btn ghost" href="${p.link}" target="_blank" rel="noopener">${p.linkText}</a>`:''}</div>`;
 det.innerHTML=`<small>Paquete seleccionado</small><h3>${p.name}</h3><div class="amount">${p.price} <span style="font-size:18px">MXN</span></div><p><b style="color:#ff2b1f">Apartas con ${p.apart}</b> · ${p.pay}. Pago en partes, sin soltar todo de golpe.</p><ul>${p.includes.map(x=>`<li>${x}</li>`).join('')}</ul><div class="spacer"></div><a class="btn" href="https://www.instagram.com/at.paginasweb/" target="_blank" rel="noopener">Quiero este paquete</a><p class="fine">Escríbenos por mensaje directo y lo cotizamos con tu negocio. Dominio y hosting aparte.</p>`;
+const IDEAL={basica:'Ideal para que te encuentren y te escriban.',negocio:'Ideal si trabajas con citas.',catalogo:'Ideal si vendes productos y cierras por mensaje.',tienda:'Ideal para vender y cobrar en línea.',pro:'Ideal si ya vendes y quieres control.',app:'Ideal para pedidos desde el celular.',apppagina:'Ideal para estar en página y app a la vez.',sistema:'Ideal si tu negocio ya necesita sistema propio.'};
+const num=t=>+t.replace(/[^0-9]/g,'');const total=num(p.price),ap=num(p.apart),resto=total-ap;
+const npay=p.pay.includes('3 pagos')?3:p.pay.includes('2 pagos')?2:1;const cada=Math.round(resto/npay);
+det.querySelector('ul').insertAdjacentHTML('afterend',`<p class="ideal">${IDEAL[p.id]||''}</p><div class="sched"><div><span>Para apartar</span><b>${money(ap)}</b></div>${npay===1?`<div><span>Al entregar</span><b>${money(resto)}</b></div>`:`<div><span>${npay} pagos de</span><b>${money(cada)}</b></div>`}<div><span>Total del paquete</span><b>${p.price} MXN</b></div></div>`);
+document.getElementById('stickyname').textContent=p.name;
+document.getElementById('stickyprice').textContent=p.price+' · Aparta '+p.apart;
 bindDemo(p);
 }
 P.forEach((p,i)=>{const b=document.createElement('button');b.className='pkg';b.setAttribute('role','tab');b.dataset.n=String(i+1).padStart(2,'0');b.innerHTML=`<b>${p.name}</b><span>${p.price}</span><small>Aparta ${p.apart}</small>`;b.onclick=()=>{stopAuto();render(i)};sel.appendChild(b)});
 render(3);
-auto=setInterval(()=>render((cur+1)%P.length),4200);
+/* sin rotación automática: el comprador manda */
 document.querySelector('.stage').addEventListener('pointerenter',stopAuto);
 addEventListener('scroll',()=>{const h=document.documentElement;document.getElementById('progress').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.15});
+document.querySelectorAll('.faqg .faq button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('open'));
 document.querySelectorAll('.step,.section-head').forEach(el=>{el.classList.add('reveal');io.observe(el)});
 </script></body></html>
