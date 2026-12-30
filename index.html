@@ -281,6 +281,17 @@ body{padding-bottom:76px}}
 .flash{animation:flashbg 1s}
 @keyframes flashbg{0%{background:#ffe9e7}100%{background:transparent}}
 
+
+.minisite .msnav{flex-wrap:wrap;row-gap:6px}
+@media(max-width:640px){
+ .pane{padding:14px}.topnav{gap:10px;font-size:12px;padding:11px 13px}
+ .sync3{gap:26px}.synccol>small{font-size:12px;margin-bottom:10px}
+ .minisite .msnav{font-size:12px;gap:9px}.minisite .msnav b{font-size:13px}
+ .msgrid{gap:8px;padding:10px}.svcgrid{gap:8px}
+ .admin .pane{padding:14px}.compare{font-size:13px}
+ .bottomnav button{padding:13px 0 15px;font-size:12px}
+}
+
 @media(max-width:900px){.hero,.stage{grid-template-columns:1fr}.selector{grid-template-columns:repeat(2,1fr)}.section-head{display:block}.section-head p{margin-top:10px}.hero-card{transform:none}}
 @media(max-width:560px){.wrap{padding:0 14px}.selector{grid-template-columns:1fr 1fr}.pkg{padding:13px}.pkg b{font-size:13px}.grid,.kpis,.steps{grid-template-columns:1fr}.preview{padding:20px}.preview h3{font-size:28px}.navcta{padding:9px 12px}.hero{margin-top:36px}h1{font-size:40px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
@@ -644,7 +655,7 @@ function bindDemo(p){
     {n:'Tenis urbano',p:899,stock:8,img:IM.te,promo:false},
     {n:'Bolsa verde',p:649,stock:4,img:IM.bo,promo:true},
     {n:'Gorra roja',p:249,stock:22,img:IM.go,promo:false}],
-   sel:0,open:true,orders:[],ventas:3240,visitas:486}}
+   sel:0,open:true,orders:[],ventas:3240,visitas:486,appcart:0,appscreen:'Inicio'}}
   const cur=()=>S.sync.products[S.sync.sel];
   const draw=(flash)=>{
    q('#synckpis').innerHTML=`<div class="kpi"><small>Ventas de hoy (página + app)</small><b>${money(S.sync.ventas)}</b></div><div class="kpi"><small>Pedidos hoy</small><b>${S.sync.orders.length+11}</b></div><div class="kpi"><small>Visitas a tu página</small><b>${S.sync.visitas}</b></div>`;
@@ -664,12 +675,14 @@ function bindDemo(p){
     <div class="ahead"><b>Moda Central</b><span>${S.sync.open?'Abierto · Pide y recoge en 30 min':'Cerrado · Abrimos mañana 9:00'}</span></div>
     <div class="abody">
      <div class="heroimg" style="height:86px;margin-bottom:8px"><img src="${IM.vr}" alt="Promo en la app"><div class="cap"><b style="font-size:14px">Puntos dobles hoy</b></div></div>
-     ${S.sync.products.map((x,i)=>`<div class="aprod ${flash&&i===S.sync.sel?'flash':''}"><img src="${x.img}" alt="${x.n}"><span style="flex:1"><b>${x.n}</b><span style="color:var(--red);font-weight:800;font-size:13px">${money(x.p)}</span> <small style="color:#888">${x.stock>0?x.stock+' disp.':'Agotado'}</small> ${x.promo?'<span class="badge2 red">2x1</span>':''}</span><button class="btn small" style="padding:6px 11px" ${x.stock>0&&S.sync.open?'':'disabled'}>+</button></div>`).join('')}
-     <p style="font-size:12px;color:#888;margin-top:10px">Tus clientes frecuentes piden en 3 toques y juntan puntos.</p>
+     ${S.sync.products.map((x,i)=>`<div class="aprod ${flash&&i===S.sync.sel?'flash':''}"><img src="${x.img}" alt="${x.n}"><span style="flex:1"><b>${x.n}</b><span style="color:var(--red);font-weight:800;font-size:13px">${money(x.p)}</span> <small style="color:#888">${x.stock>0?x.stock+' disp.':'Agotado'}</small> ${x.promo?'<span class="badge2 red">2x1</span>':''}</span><button class="btn small" data-appadd="${i}" style="padding:6px 11px" ${x.stock>0&&S.sync.open?'':'disabled'}>+</button></div>`).join('')}
+     <p style="font-size:12px;color:#888;margin-top:10px" id="appstatus">${S.sync.appscreen==='Carrito'?'Carrito de la app: '+S.sync.appcart+' producto(s). Toca + para agregar más.':S.sync.appscreen==='Pedidos'?'Pedidos de la app: '+S.sync.orders.filter(o=>o[2]==='App').length+' hoy. Caen en el mismo panel.':S.sync.appscreen==='Perfil'?'Perfil del cliente: 320 puntos y pedidos anteriores.':'Tus clientes frecuentes piden en 3 toques y juntan puntos.'}</p>
     </div>
-    <div class="bottomnav"><button class="on">Inicio</button><button>Carrito</button><button>Pedidos</button><button>Perfil</button></div>`;
+    <div class="bottomnav">${['Inicio','Carrito','Pedidos','Perfil'].map(t=>`<button data-appscreen="${t}" class="${t===S.sync.appscreen?'on':''}">${t}${t==='Carrito'&&S.sync.appcart?' ('+S.sync.appcart+')':''}</button>`).join('')}</div>`;
    q('#syncorders').innerHTML=S.sync.orders.length?S.sync.orders.map((o,i)=>`<div class="line"><span>${o[0]}<br><small style="color:#999">${o[2]}</small></span><span><b>${o[1]}</b><br><button class="chip" data-ostatus="${i}">${o[3]}${o[3]==='Entregado'?'':' →'}</button></span></div>`).join('')
     :'<p style="font-size:13px;color:#777">Simula un pedido y mira cómo cae aquí, venga de la página o de la app.</p>';
+   qa('[data-appadd]').forEach(b=>b.onclick=()=>{S.sync.appcart++;S.sync.appscreen='Carrito';draw()});
+   qa('[data-appscreen]').forEach(b=>b.onclick=()=>{S.sync.appscreen=b.dataset.appscreen;draw()});
    qa('[data-ostatus]').forEach(b=>b.onclick=()=>{const flow=['Nuevo','Preparando','Entregado'];const o=S.sync.orders[b.dataset.ostatus];o[3]=flow[Math.min(flow.indexOf(o[3])+1,2)];draw()});
   };
   const order=src=>{const x=cur();if(!S.sync.open||x.stock<=0){S.sync.orders.unshift([x.n+' · sin existencia o tienda cerrada',money(0),src,'Nuevo']);draw();return}
