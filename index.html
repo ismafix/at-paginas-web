@@ -453,6 +453,7 @@ function bindDemo(p){
  const pulse=el=>{if(el){el.classList.remove('pulse');void el.offsetWidth;el.classList.add('pulse')}};
  if(p.id==='basica'){
   qa('.faq button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('open'));
+  qa('.topnav span').forEach(sp=>sp.onclick=()=>{const t=sp.textContent;const el=t.includes('Galería')?q('.gallery'):t.includes('Servicios')?q('.svcgrid'):t.includes('cita')||t.includes('Contacto')?q('#chatlog'):q('.heroimg');if(el)el.scrollIntoView({behavior:'smooth',block:'center'})});
   const ans={'¿Cuánto cuesta el corte?':'El corte cuesta $150 y tarda 30 minutos.','¿Dónde están?':'Av. Central 123, Ciudad Azteca, a 5 min del metro.','¿Abren domingo?':'Domingo cerramos. Lunes a sábado de 9:00 a 19:00.'};
   qa('[data-q]').forEach(b=>b.onclick=()=>{q('#chatlog').innerHTML+=`<div style="margin-top:8px"><b style="color:#111">Tú:</b> ${b.dataset.q}<br><b style="color:var(--red)">Negocio:</b> ${ans[b.dataset.q]}</div>`});
  }
@@ -533,7 +534,7 @@ function bindDemo(p){
      <b style="color:#111;font-size:13px">Entrega</b>
      <div class="chips"><button class="chip${S.shop.ship===60?' on':''}" data-ship="60">Envío a domicilio $60</button><button class="chip${S.shop.ship===0?' on':''}" data-ship="0">Recoger en tienda gratis</button></div>
      <b style="color:#111;font-size:13px">Pago</b>
-     <div class="chips"><button class="chip on">Tarjeta en línea</button><button class="chip">Transferencia</button><button class="chip">Efectivo al recoger</button></div>
+     <div class="chips" id="paymethods"><button class="chip on">Tarjeta en línea</button><button class="chip">Transferencia</button><button class="chip">Efectivo al recoger</button></div>
     </div>
     <div class="sidebox"><b>Resumen</b>
      <div class="line"><span>Subtotal</span><b>${money(sub)}</b></div>
@@ -550,6 +551,7 @@ function bindDemo(p){
     qa('[data-qty]').forEach(b=>b.onclick=()=>{const[i,d]=b.dataset.qty.split('|');S.shop.cart[i]+= +d;if(S.shop.cart[i]<=0)delete S.shop.cart[i];draw()});
     qa('[data-ship]').forEach(b=>b.onclick=()=>{S.shop.ship=+b.dataset.ship;draw()});
     q('#backshop').onclick=()=>{S.shop.view='tienda';draw()};
+    qa('#paymethods .chip').forEach(b=>b.onclick=()=>qa('#paymethods .chip').forEach(x=>x.classList.toggle('on',x===b)));
     q('#ckname').oninput=e=>S.shop.name=e.target.value;q('#ckaddr').oninput=e=>S.shop.addr=e.target.value;
     const acp=q('#applycoupon');if(acp)acp.onclick=()=>{S.shop.coupon=q('#shopcoupon').value.trim().toUpperCase()==='REYES10';S.shop.err=S.shop.coupon?'':'Ese cupón no existe. Prueba REYES10.';draw()};
     q('#paybtn').onclick=()=>{if(!q('#ckname').value.trim()||!q('#ckaddr').value.trim()){S.shop.err='Falta tu nombre o la dirección de entrega.';draw();return}S.shop.err='';S.shop.order='#'+Math.floor(1000+Math.random()*9000);S.shop.view='done';draw()};
