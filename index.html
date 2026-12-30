@@ -450,6 +450,21 @@ function demoHTML(p){
 }
 function bindDemo(p){
  const q=s=>prev.querySelector(s),qa=s=>[...prev.querySelectorAll(s)];
+ qa('.topnav span').forEach(sp=>{sp.style.cursor='pointer';sp.onclick=()=>{
+  const t=sp.textContent.trim();
+  const go=el=>{if(el)el.scrollIntoView({behavior:'smooth',block:'center'})};
+  if(t.includes('Carrito')||t.includes('pedido'))return go(q('#shopbar')||q('#catbar')||q('.cartbar'));
+  if(t.includes('Reservar')||t.includes('cita'))return go(q('#bookbtn'));
+  if(t.includes('Mis citas'))return go(q('#miscitas'));
+  if(t.includes('Pedidos'))return go(q('#syncorders')||q('#propane'));
+  if(t.includes('Productos')||t.includes('Catálogo')||t.includes('Ofertas')||t.includes('Novedades'))return go(q('.prodgrid')||q('.msgrid')||q('#catgrid'));
+  if(t.includes('Reportes'))return go(q('#synckpis'));
+  if(t.includes('Servicios'))return go(q('.svcgrid'));
+  if(t.includes('Galería'))return go(q('.gallery'));
+  if(t.includes('Contacto'))return go(q('#chatlog')||q('.sidebox'));
+  return go(q('.heroimg')||q('.pane'));
+ }});
+
  const pulse=el=>{if(el){el.classList.remove('pulse');void el.offsetWidth;el.classList.add('pulse')}};
  if(p.id==='basica'){
   qa('.faq button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('open'));
