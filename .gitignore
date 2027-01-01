@@ -1,0 +1,17 @@
+# Secretos y entorno: nunca al repo público
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.keystore
+*secret*
+*credencial*
+# Archivos de trabajo (capturas, versiones viejas, videos de revisión):
+# la página publicada solo necesita index.html
+index-v1.html
+*.png
+collage-ejemplo.jpg
+recorrido-at.mp4
+img/
+vid/
